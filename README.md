@@ -1,4 +1,8 @@
-# Told Softly Factory v0.2 (Render)
-Deploy this repo to Render. Add secret ELEVENLABS_API_KEY.
-Open /generate to make the first real ElevenLabs narration file.
-Voice ID is already configured.
+# Told Softly Factory v0.3
+Flat-layout Render test.
+
+Render settings:
+- Runtime: Python
+- Build command: pip install -r requirements.txt
+- Start command: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 240
+- Secret env var: ELEVENLABS_API_KEY
